@@ -1,0 +1,9 @@
+{
+  "name": "Copy of Restaurant & Bar 2202",
+  "description": "L'excellence culinaire et l'ambiance bar lounge à Amadahomé, Lomé. Découvrez notre menu assisté par IA.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
